@@ -12,16 +12,16 @@ https://open-meteo.com/en/docs
     Opdaterer myApp med HTML elementet med id'et "myApp",
     Kalder FetchData().
 
-##BuildMobilLoading()
+## BuildMobilLoading()
    Byg et view der viser brugeren at siden loades.
 
-##BuildTabletLoading()
+## BuildTabletLoading()
    Byg et view der viser brugeren at siden loades.
 
-##BuildPCLoading()
+## BuildPCLoading()
    Byg et view der viser brugeren at siden loades.
 
-##FetchData()
+## FetchData()
    Henter data fra open-meteo API (https://open-meteo.com/en/docs)
    Kalder DataConversion() med rå data.
    Hvis den ikke kan få data kaldes ErrorView()
