@@ -2,4 +2,4 @@
 
 
 ## Vejr API
-https://confluence.govcloud.dk/display/FDAPI/Forecast+Data
+https://open-meteo.com/en/docs
