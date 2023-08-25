@@ -1,0 +1,1 @@
+# Funktionsbeskrivelse ud fra flowchart
