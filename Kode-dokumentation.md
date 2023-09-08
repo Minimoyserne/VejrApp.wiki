@@ -19,6 +19,7 @@ https://open-meteo.com/en/docs
     Hvis den ikke kan få data kaldes ErrorView()
 
 ## FetchData()
+    Får data fra GeoData.
     Henter data fra open-meteo API (https://open-meteo.com/en/docs) med en fetch.
     Kalder DataConversion() med rå data.
     Hvis den ikke kan få data kaldes ErrorView()
