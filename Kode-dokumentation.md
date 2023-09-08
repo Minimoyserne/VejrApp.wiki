@@ -11,53 +11,53 @@ https://open-meteo.com/en/docs
     Kalder GeoData().
 
 ## BuildLoadingScreen()
-   Byg et view der viser brugeren at siden loades.
+    Byg et view der viser brugeren at siden loades.
 
 ## GeoData()
-   Henter locations data med fetch.
-   Kalder FetchData()
+    Henter locations data med fetch.
+    Kalder FetchData()
 
 ## FetchData()
-   Henter data fra open-meteo API (https://open-meteo.com/en/docs) med en fetch.
-   Kalder DataConversion() med rå data.
-   Hvis den ikke kan få data kaldes ErrorView()
+    Henter data fra open-meteo API (https://open-meteo.com/en/docs) med en fetch.
+    Kalder DataConversion() med rå data.
+    Hvis den ikke kan få data kaldes ErrorView()
 
 ## DataConversion()
-   Kalder MakeDayData() med data
-   Kalder Make WeekData() med data
-   Kalder BuildMobilView() med data
-   Kalder BuildTabletView() med data
-   Kalder BuildPCView() med data
+    Kalder MakeDayData() med data
+    Kalder Make WeekData() med data
+    Kalder BuildMobilView() med data
+    Kalder BuildTabletView() med data
+    Kalder BuildPCView() med data
 
 ## MakeDayData()
-   Find DayData og send retur til DataConversion()
+    Find DayData og send retur til DataConversion()
 
 ## MakeWeekData()
-   Find WeekData og send retur til DataConversion()
+    Find WeekData og send retur til DataConversion()
 
 ## BuildMobilView()
-   Byg HTML og indset data fra DataConversion()
-   Lyt efter Click på menuknap > Kalder BuildMenu()
+    Byg HTML og indset data fra DataConversion()
+    Lyt efter Click på menuknap > Kalder BuildMenu()
 
 ## Kalder BuildTabletVies()
-   Byg HTML og indset data fra DataConversion()
-   Lyt efter Click på menuknap > Kalder BuildMenu()
-   Lyt efter Click på dagknap > Kalder BuildDayView()
+    Byg HTML og indset data fra DataConversion()
+    Lyt efter Click på menuknap > Kalder BuildMenu()
+    Lyt efter Click på dagknap > Kalder BuildDayView()
 
 ## Kalder BuildPCView()
-   Byg HTML og indset data fra DataConversion()
-   Lyt efter click på ugeknap > Kalder BuildWeekView()
-   Lyt efter click på dagknap > kalder BuildDayPCView()
+    Byg HTML og indset data fra DataConversion()
+    Lyt efter click på ugeknap > Kalder BuildWeekView()
+    Lyt efter click på dagknap > kalder BuildDayPCView()
 
 ## BuildMenu()
-   Byg menu HTML
+    Byg menu HTML
 
 ## BuildDayView()
-   Byg HTML og indset data fra DataConversion()
+    Byg HTML og indset data fra DataConversion()
 
 ## BuildWeekView()
-   Byg HTML og indset data fra DataConversion()
+    Byg HTML og indset data fra DataConversion()
 
 ## BuildDayPCView()
-   Byg HTML og indset data fra DataConversion()
+    Byg HTML og indset data fra DataConversion()
    
