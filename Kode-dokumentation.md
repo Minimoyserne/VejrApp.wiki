@@ -16,6 +16,7 @@ https://open-meteo.com/en/docs
 ## GeoData()
     Henter locations data med fetch.
     Kalder FetchData()
+    Hvis den ikke kan få data kaldes ErrorView()
 
 ## FetchData()
     Henter data fra open-meteo API (https://open-meteo.com/en/docs) med en fetch.
