@@ -22,6 +22,10 @@ https://open-meteo.com/en/docs
     Får data fra GeoData.
     Henter data fra open-meteo API (https://open-meteo.com/en/docs) med en fetch. 
     Vi skal bruge følgende informationer fra API: 
+    1. 
+    
+    > 
+
     * sol op på dagen
     * sol ned på dagen
     * Højeste temperatur på dagen
