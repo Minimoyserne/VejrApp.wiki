@@ -22,22 +22,19 @@ https://open-meteo.com/en/docs
     Får data fra GeoData.
     Henter data fra open-meteo API (https://open-meteo.com/en/docs) med en fetch. 
     Vi skal bruge følgende informationer fra API: 
-    1. dfb
-    
-    > db
 
-    * sol op på dagen
-    * sol ned på dagen
-    * Højeste temperatur på dagen
-    * Laveste temperatur på dagen
-    * Vejr typen lige nu og 5 dage frem  
-    * Vindhastighed lige nu og 8 timer frem(2 timer int.) og 5 dage frem 
-    * Vindretning lige nu og 8 timer frem(2 timer int.) og 5 dage frem 
-    * Temperaturen lige nu og 8 timer frem(2 timer int.) og 5 dage frem
-    * UV maks lige nu og 6 timer frem(2 timer int.)
-    * Luftfugtighed lige nu og 6 timer frem(2 timer int.)
-    * Nedbør lige nu
-    * Klokken lige nu. 
+    > sol op på dagen
+    > sol ned på dagen
+    > Højeste temperatur på dagen
+    > Laveste temperatur på dagen
+    > Vejr typen lige nu og 5 dage frem  
+    > Vindhastighed lige nu og 8 timer frem(2 timer int.) og 5 dage frem 
+    > Vindretning lige nu og 8 timer frem(2 timer int.) og 5 dage frem 
+    > Temperaturen lige nu og 8 timer frem(2 timer int.) og 5 dage frem
+    > UV maks lige nu og 6 timer frem(2 timer int.)
+    > Luftfugtighed lige nu og 6 timer frem(2 timer int.)
+    > Nedbør lige nu
+    > Klokken lige nu. 
 
     Kalder DataConversion() med rå data.
     Hvis den ikke kan få data kaldes ErrorView()
