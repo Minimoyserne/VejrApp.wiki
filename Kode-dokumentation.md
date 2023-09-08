@@ -29,6 +29,7 @@ https://open-meteo.com/en/docs
     Kalder BuildMobilView() med data
     Kalder BuildTabletView() med data
     Kalder BuildPCView() med data
+    Gemmer nødvendig data i globale variabler.
 
 ## MakeDayData()
     Find DayData og send retur til DataConversion()
