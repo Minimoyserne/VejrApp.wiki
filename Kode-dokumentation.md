@@ -20,17 +20,29 @@ https://open-meteo.com/en/docs
 
 ## FetchData()
     Får data fra GeoData.
-    Henter data fra open-meteo API (https://open-meteo.com/en/docs) med en fetch.
+    Henter data fra open-meteo API (https://open-meteo.com/en/docs) med en fetch. VI skal bruge følgende informationer fra API: 
+* sol op på dagen
+* sol ned på dagen
+* Højeste temperatur på dagen
+* Laveste temperatur på dagen
+* Vejr typen lige nu og 5 dage frem  
+* Vindhastighed lige nu og 8 timer frem(2 timer int.) og 5 dage frem 
+* Vindretning lige nu og 8 timer frem(2 timer int.) og 5 dage frem 
+* Temperaturen lige nu og 8 timer frem(2 timer int.) og 5 dage frem
+* UV maks lige nu og 6 timer frem(2 timer int.)
+* Luftfugtighed lige nu og 6 timer frem(2 timer int.)
+* Nedbør lige nu
+* Klokken lige nu. 
+
     Kalder DataConversion() med rå data.
     Hvis den ikke kan få data kaldes ErrorView()
 
 ## DataConversion()
-    Kalder MakeDayData() med data
-    Kalder Make WeekData() med data
-    Kalder BuildMobilView() med data
-    Kalder BuildTabletView() med data
-    Kalder BuildPCView() med data
-    Gemmer nødvendig data i globale variabler.
+    Kalder MakeDayData() med data opdatere DayData variablen med resultatet
+    Kalder MakeWeekData() med data opdatere WeekData variablen med resultatet
+    Hvis vi er på mobil skal den BuildMobilView() med data
+    Hvis vi er på tablet skal den BuildTabletView() med data
+    Hvis vi er på pc skal den BuildPCView() med data
 
 ## MakeDayData()
     Find DayData og send retur til DataConversion()
@@ -50,7 +62,7 @@ https://open-meteo.com/en/docs
 ## Kalder BuildPCView()
     Byg HTML og indset data fra DataConversion()
     Lyt efter click på ugeknap > Kalder BuildWeekView()
-    Lyt efter click på dagknap > kalder BuildDayPCView()
+    Lyt efter click på dagknap > kalder BuildDayView()
 
 ## BuildMenu()
     Byg menu HTML
@@ -59,8 +71,4 @@ https://open-meteo.com/en/docs
     Byg HTML og indset data fra DataConversion()
 
 ## BuildWeekView()
-    Byg HTML og indset data fra DataConversion()
-
-## BuildDayPCView()
-    Byg HTML og indset data fra DataConversion()
-   
+    Byg HTML og indset data fra DataConversion() 
