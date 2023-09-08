@@ -10,7 +10,7 @@ https://open-meteo.com/en/docs
     Kalder BuildTabletLoading(),
     Kalder BuildPCLoading(), 
     Opdaterer myApp med HTML elementet med id'et "myApp",
-    Kalder FetchData().
+    Kalder GeoData().
 
 ## BuildMobilLoading()
    Byg et view der viser brugeren at siden loades.
@@ -20,6 +20,10 @@ https://open-meteo.com/en/docs
 
 ## BuildPCLoading()
    Byg et view der viser brugeren at siden loades.
+
+## GeoData()
+   Henter locations data.
+   Kalder FetchData()
 
 ## FetchData()
    Henter data fra open-meteo API (https://open-meteo.com/en/docs)
