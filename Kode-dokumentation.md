@@ -2,7 +2,11 @@
 
 
 ## Vejr API
-https://open-meteo.com/en/docs
+    https://open-meteo.com/en/docs
+    Vores API, med de oplysninger vi skal bruge (beskrevet i FetchData)
+    https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&hourly=temperature_2m,relativehumidity_2m,precipitation,weathercode,windspeed_10m,winddirection_10m,uv_index&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset&timezone=Europe%2FBerlin
+
+
 
 #Funktioner
 ## InitApp()
