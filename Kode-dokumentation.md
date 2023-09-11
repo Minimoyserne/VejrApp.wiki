@@ -56,7 +56,7 @@ https://open-meteo.com/en/docs
     Byg HTML og indset data fra DataConversion()
     Lyt efter Click på menuknap > Kalder BuildMenu()
 
-## Kalder BuildTabletVies()
+## BuildTabletVies()
     Byg HTML og indset data fra DataConversion()
     Lyt efter Click på menuknap > Kalder BuildMenu()
     Lyt efter Click på dagknap > Kalder BuildDayView()
